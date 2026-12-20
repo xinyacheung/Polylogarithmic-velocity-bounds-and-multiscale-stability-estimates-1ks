@@ -1,0 +1,10 @@
+import KS.Stability.ShockProfiles.ShootingIntegerData
+set_option cbv.maxSteps 50000000
+namespace KS.Stability.ShotIntegerCertificate
+open ShotIntBox
+set_option maxHeartbeats 6000000
+set_option maxRecDepth 100000
+theorem checked1 (k : Fin 3) : rowCheck table e z 1 k.val=true := by
+  fin_cases k <;> decide_cbv
+
+end KS.Stability.ShotIntegerCertificate

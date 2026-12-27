@@ -1,4 +1,4 @@
-**[Polylogarithmic velocity bounds and multiscale stability estimates for the Kuramoto--Sivashinsky equation on the real line](https://arxiv.org/abs/2612.32945)**
+# [Polylogarithmic velocity bounds and multiscale stability estimates for the Kuramoto--Sivashinsky equation on the real line](https://arxiv.org/abs/2612.32945)
 
 Authors: Zihao Li, Qiao Ke, Zhongpu Qiu*, Xin-Ya Zhang*
 

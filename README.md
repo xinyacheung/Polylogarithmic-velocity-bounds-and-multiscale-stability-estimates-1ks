@@ -1,5 +1,7 @@
 **[Polylogarithmic velocity bounds and multiscale stability estimates for the Kuramoto--Sivashinsky equation on the real line](https://arxiv.org/abs/2612.32945)**
 
+Authors: Zihao Li, Qiao Ke, Zhongpu Qiu*, Xin-Ya Zhang*
+
 This Lean 4 project formalizes global existence, uniqueness, higher regularity,
 stability and velocity bounds for the one-dimensional Kuramoto–Sivashinsky equation. For a
 real-valued initial height $\phi_0$ on $\mathbb R$, the equation is
